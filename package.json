@@ -16,11 +16,11 @@
     "react-scripts": "5.0.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "webpack --mode production",
+    "start": "node init && react-scripts start",
+    "build": "node init && webpack --mode production",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
-    "dev" : "webpack-dev-server --open --mode development"
+    "dev": "node init && webpack-dev-server --open --mode development"
   },
   "eslintConfig": {
     "extends": [
